@@ -67,8 +67,8 @@
 | Proyecto · Project | 🇲🇽 Qué hace | 🇺🇸 What it does | Stack |
 |---|---|---|---|
 | [**ITSM**](https://github.com/Jairh1294/ITSM) | SaaS de gestión de servicios de TI | IT service management SaaS | Python |
-| [**Auto-Grader**](https://github.com/Jairh1294/Auto-Grader) | Flujo que califica exámenes automáticamente | Workflow that grades exams automatically | _agregar · add_ |
-| [**Cafe-AI**](https://github.com/Jairh1294/Cafe-AI) | _Describe aquí el proyecto_ | _Describe the project here_ | _agregar · add_ |
+| [**Auto-Grader**](https://github.com/Jairh1294/Auto-Grader) | Flujo que califica exámenes automáticamente | Workflow that grades exams automatically | n8n |
+| [**Cafe-AI**](https://github.com/Jairh1294/Cafe-AI) | Bot para tomar pedidos vía telefónica | Bot for taking orders over the phone | n8n y vapi |
 | [**vitalia**](https://github.com/Jairh1294/vitalia) | Sitio web para un servicio médico | Website for a medical service | HTML |
  
 <details>
